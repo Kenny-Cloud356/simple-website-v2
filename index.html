@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kome | DevOps & SRE</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="hero">
+        <nav class="nav">
+            <span class="brand">Kome</span>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Hi, I'm Kome.</h1>
+            <p>Aspiring DevOps / SRE engineer. I build, ship, and keep things running.</p>
+            <a class="cta" href="#contact">Get in touch</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <h2>About</h2>
+            <p>
+                I work with Linux, Docker, Jenkins, AWS, and Nginx to automate the path
+                from <em>git push</em> to a live, reliable service.
+            </p>
+        </section>
+
+        <section id="stack" class="section alt">
+            <h2>Stack</h2>
+            <ul class="stack-grid">
+                <li>AWS EC2</li>
+                <li>Docker</li>
+                <li>Jenkins</li>
+                <li>Nginx</li>
+                <li>Linux (Ubuntu)</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:immaculateepole@gmail.com">immaculateepole@gmail.com</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Kome. Deployed via Jenkins + Docker on AWS.</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
