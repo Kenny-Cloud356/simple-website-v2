@@ -4,7 +4,7 @@ pipeline {
     environment {
         IMAGE_NAME     = 'simple-website'
         CONTAINER_NAME = 'simple-website'
-        HOST_PORT      = '8080'
+        HOST_PORT      = '3000'
     }
 
     stages {
