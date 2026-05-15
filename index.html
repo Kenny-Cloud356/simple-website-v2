@@ -3,56 +3,117 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kome | DevOps & SRE</title>
+    <title>Ekolle Kenedy | Cloud Engineer</title>
+    <meta name="description" content="Cloud Engineer specialising in AWS, Terraform, and Kubernetes. Building secure, scalable infrastructure for regulated environments." />
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header class="hero">
-        <nav class="nav">
-            <span class="brand">Kome</span>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#stack">Stack</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-
-        <div class="hero-content">
-            <h1>Hi, I'm Kome.</h1>
-            <p>Aspiring DevOps / SRE engineer. I build, ship, and keep things running.</p>
-            <a class="cta" href="#contact">Get in touch</a>
+    <header class="topbar">
+        <div class="container">
+            <span class="brand">Ekolle Kenedy</span>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
         </div>
     </header>
 
     <main>
+        <section class="hero">
+            <div class="container">
+                <span class="eyebrow">Cloud Engineer · AWS</span>
+                <h1>Secure, scalable infrastructure that ships and stays up.</h1>
+                <p class="lead">
+                    I design and operate production-grade cloud platforms — Terraform-managed,
+                    multi-region, compliance-aware. Currently focused on regulated healthcare
+                    and high-traffic retail.
+                </p>
+                <a class="btn-primary" href="#contact">Get in touch</a>
+            </div>
+        </section>
+
         <section id="about" class="section">
-            <h2>About</h2>
-            <p>
-                I work with Linux, Docker, Jenkins, AWS, and Nginx to automate the path
-                from <em>git push</em> to a live, reliable service.
-            </p>
+            <div class="container narrow">
+                <h2>About</h2>
+                <p>
+                    Seven years building and running cloud infrastructure for businesses that
+                    can't afford downtime — retail e-commerce through peak trading, regulated
+                    energy environments, and now healthcare. I bias toward boring tech,
+                    well-named modules, and runbooks someone else can follow at 2&nbsp;a.m.
+                </p>
+            </div>
         </section>
 
-        <section id="stack" class="section alt">
-            <h2>Stack</h2>
-            <ul class="stack-grid">
-                <li>AWS EC2</li>
-                <li>Docker</li>
-                <li>Jenkins</li>
-                <li>Nginx</li>
-                <li>Linux (Ubuntu)</li>
-                <li>Git &amp; GitHub</li>
-            </ul>
+        <section id="services" class="section alt">
+            <div class="container">
+                <h2>What I do</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Cloud architecture</h3>
+                        <p>HA, multi-AZ, multi-region AWS designs. VPC, IAM, KMS, networking — the full landing-zone story.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Infrastructure as Code</h3>
+                        <p>Terraform, AWS CDK, CloudFormation. Modular, tested, state locked in S3 + DynamoDB.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Containers &amp; CI/CD</h3>
+                        <p>ECS Fargate, EKS with Helm, GitHub Actions and Jenkins pipelines. Build once, deploy anywhere.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Cost &amp; reliability</h3>
+                        <p>Observability, incident response, DR runbooks, cost optimisation — 25% bill reduction at EDF.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section id="contact" class="section">
-            <h2>Contact</h2>
-            <p>Email: <a href="mailto:immaculateepole@gmail.com">immaculateepole@gmail.com</a></p>
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Selected work</h2>
+
+                <article class="project">
+                    <h3>Sentinel — Multi-region patient telemetry platform</h3>
+                    <p>
+                        Reference architecture for regulated healthcare data on AWS.
+                        ECS Fargate across three AZs, RDS Multi-AZ with a cross-region read replica,
+                        Route 53 health-check failover, KMS-encrypted end-to-end.
+                        Fully provisioned with Terraform; NHS DSPT / HIPAA-aligned controls.
+                    </p>
+                    <p class="meta">Terraform · ECS Fargate · RDS · KMS · WAF · GitHub Actions</p>
+                </article>
+
+                <article class="project">
+                    <h3>This site — end-to-end CI/CD on AWS</h3>
+                    <p>
+                        Pushed from my laptop to GitHub, built and deployed by Jenkins on EC2,
+                        served from a Docker container behind host Nginx with a Let's Encrypt cert
+                        and HTTP&rarr;HTTPS redirect. Every change you see here came through the pipeline.
+                    </p>
+                    <p class="meta">Jenkins · Docker · Nginx · Let's Encrypt · DuckDNS · EC2</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section alt">
+            <div class="container narrow center">
+                <h2>Get in touch</h2>
+                <p class="muted">Open to Cloud Engineer / SRE roles in the UK and remote.</p>
+                <p class="contact-links">
+                    <a href="mailto:ekollekenedy@yahoo.com">ekollekenedy@yahoo.com</a>
+                    <span class="sep">·</span>
+                    <a href="https://github.com/Kenny-Cloud356" target="_blank" rel="noopener">github.com/Kenny-Cloud356</a>
+                </p>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; <span id="year"></span> Kome. Deployed via Jenkins + Docker on AWS.</p>
+        <div class="container">
+            <small>&copy; <span id="year"></span> Ekolle Kenedy &middot; Built locally, shipped via Jenkins.</small>
+        </div>
     </footer>
 
     <script>
